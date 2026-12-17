@@ -1,0 +1,25 @@
+{
+  "name": "amoeba/service-intelligence-sdk",
+  "description": "Amoeba Service Intelligence (ASI) PHP & Laravel SDK",
+  "type": "library",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Amoeba\\ServiceIntelligence\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Amoeba\\ServiceIntelligence\\Laravel\\AmoebaServiceProvider"
+      ]
+    }
+  }
+}
